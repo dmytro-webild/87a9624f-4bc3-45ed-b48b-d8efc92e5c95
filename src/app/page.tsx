@@ -86,7 +86,7 @@ export default function LandingPage() {
           href: "#diagnostic",
         },
       ]}
-      imageSrc="https://pixabay.com/get/g608b4096160bc614d9643630b3295e3a605db99298efeef52e0e43e63dfd879c26d24aeaacbcd1a65e08de4f9598ba158389b329df02208f7e47c0dd000c8fd9_1280.jpg"
+      imageSrc="https://pixabay.com/get/g608b4096160bc614d9643630b3295e3a605db99298efeef52e0e43e63dfd879c26d24aeaacbcd1a65e08de4f9598ba158389b329df02208f7e47c0dd000c8fd9_1280.jpg?_wi=1"
       mediaAnimation="slide-up"
       avatars={[
         {
@@ -144,25 +144,25 @@ export default function LandingPage() {
         {
           title: "동기 부족",
           description: "시켜야만 공부하는 우리 아이",
-          imageSrc: "https://pixabay.com/get/g3e5740b9bb4361e5b407252e5ddf34dc98804e2a5801e3af79b857760eba945f468e2b22d1632352d184e389033de72a3560b79d93cdcadd4a52991bf1848c55_1280.jpg",
+          imageSrc: "https://pixabay.com/get/g3e5740b9bb4361e5b407252e5ddf34dc98804e2a5801e3af79b857760eba945f468e2b22d1632352d184e389033de72a3560b79d93cdcadd4a52991bf1848c55_1280.jpg?_wi=1",
           imageAlt: "checklist student assessment professional",
         },
         {
           title: "단절된 대화",
           description: "공부 얘기만 하면 멈추는 대화",
-          imageSrc: "https://pixabay.com/get/g608b4096160bc614d9643630b3295e3a605db99298efeef52e0e43e63dfd879c26d24aeaacbcd1a65e08de4f9598ba158389b329df02208f7e47c0dd000c8fd9_1280.jpg",
+          imageSrc: "https://pixabay.com/get/g608b4096160bc614d9643630b3295e3a605db99298efeef52e0e43e63dfd879c26d24aeaacbcd1a65e08de4f9598ba158389b329df02208f7e47c0dd000c8fd9_1280.jpg?_wi=2",
           imageAlt: "checklist student assessment professional",
         },
         {
           title: "회피 습관",
           description: "쉽게 미루고 자꾸 회피하는 아이",
-          imageSrc: "https://pixabay.com/get/g40b06a9c6c7f3a5386981fc4f31c9853b6dc4cf8289cbb9a4405130ad6e8c962a87c917ffcbc1ffb70eb723c354689c967512828cbad51392b43773c0a744f7e_1280.jpg",
+          imageSrc: "https://pixabay.com/get/g40b06a9c6c7f3a5386981fc4f31c9853b6dc4cf8289cbb9a4405130ad6e8c962a87c917ffcbc1ffb70eb723c354689c967512828cbad51392b43773c0a744f7e_1280.jpg?_wi=1",
           imageAlt: "checklist student assessment professional",
         },
         {
           title: "표현의 어려움",
           description: "자기 생각을 말하지 못하는 아이",
-          imageSrc: "https://pixabay.com/get/g0609ce102634a26671ff23c0ab22f8758930e69948732b2bc9411ea179a3e4721fe615da71f71493062c910114b0794f_1280.jpg",
+          imageSrc: "https://pixabay.com/get/g0609ce102634a26671ff23c0ab22f8758930e69948732b2bc9411ea179a3e4721fe615da71f71493062c910114b0794f_1280.jpg?_wi=1",
           imageAlt: "checklist student assessment professional",
         },
         {
@@ -190,7 +190,7 @@ export default function LandingPage() {
       title="더 큰 잔소리보다, 아이의 방향을 바로 잡는 코칭"
       description="싱클레어 코칭은 아이를 억지로 바꾸려 하지 않습니다. 먼저 아이가 어디서 막혀 있는지 확인하고, 자기 생각을 말로 꺼내고, 작은 계획을 세우는 실제적 경험을 만듭니다."
       subdescription="아이의 방향이 바로 서면, 속도는 스스로 붙습니다."
-      imageSrc="https://pixabay.com/get/g40b06a9c6c7f3a5386981fc4f31c9853b6dc4cf8289cbb9a4405130ad6e8c962a87c917ffcbc1ffb70eb723c354689c967512828cbad51392b43773c0a744f7e_1280.jpg"
+      imageSrc="https://pixabay.com/get/g40b06a9c6c7f3a5386981fc4f31c9853b6dc4cf8289cbb9a4405130ad6e8c962a87c917ffcbc1ffb70eb723c354689c967512828cbad51392b43773c0a744f7e_1280.jpg?_wi=2"
       mediaAnimation="slide-up"
       icon={Lightbulb}
     />
@@ -210,19 +210,19 @@ export default function LandingPage() {
         {
           title: "자존감",
           description: "작은 성공으로 스스로를 믿는 힘",
-          imageSrc: "https://pixabay.com/get/g608b4096160bc614d9643630b3295e3a605db99298efeef52e0e43e63dfd879c26d24aeaacbcd1a65e08de4f9598ba158389b329df02208f7e47c0dd000c8fd9_1280.jpg",
+          imageSrc: "https://pixabay.com/get/g608b4096160bc614d9643630b3295e3a605db99298efeef52e0e43e63dfd879c26d24aeaacbcd1a65e08de4f9598ba158389b329df02208f7e47c0dd000c8fd9_1280.jpg?_wi=3",
           imageAlt: "place setting, dinner, table setting, blue transfer ware, blue dishes, yellow roses, vintage, vintage china, vintage dishes, anniversary, setting, place, plate, table, silverware, dining, white, fork, restaurant, knife, banquet, formal, lunch, cutlery, elegant, meal, dine, utensil, napkin, glass, service, dish, food, silver, eat, flatware, party, reception, wedding, celebration, fine, porcelain, china, spoon, tableware, easter, spring, summer, happy mothers day, kitchen, dishware, traditional, lovely, feminine, beautiful, nature, crystal, candles, eastercollection",
         },
         {
           title: "자기주도학습",
           description: "스스로 목표를 세우고 실행하는 힘",
-          imageSrc: "https://pixabay.com/get/g40b06a9c6c7f3a5386981fc4f31c9853b6dc4cf8289cbb9a4405130ad6e8c962a87c917ffcbc1ffb70eb723c354689c967512828cbad51392b43773c0a744f7e_1280.jpg",
+          imageSrc: "https://pixabay.com/get/g40b06a9c6c7f3a5386981fc4f31c9853b6dc4cf8289cbb9a4405130ad6e8c962a87c917ffcbc1ffb70eb723c354689c967512828cbad51392b43773c0a744f7e_1280.jpg?_wi=3",
           imageAlt: "place setting, dinner, table setting, blue transfer ware, blue dishes, yellow roses, vintage, vintage china, vintage dishes, anniversary, setting, place, plate, table, silverware, dining, white, fork, restaurant, knife, banquet, formal, lunch, cutlery, elegant, meal, dine, utensil, napkin, glass, service, dish, food, silver, eat, flatware, party, reception, wedding, celebration, fine, porcelain, china, spoon, tableware, easter, spring, summer, happy mothers day, kitchen, dishware, traditional, lovely, feminine, beautiful, nature, crystal, candles, eastercollection",
         },
         {
           title: "부모와의 대화",
           description: "부딪히기보다 소통하는 상태 설명 능력",
-          imageSrc: "https://pixabay.com/get/g3e5740b9bb4361e5b407252e5ddf34dc98804e2a5801e3af79b857760eba945f468e2b22d1632352d184e389033de72a3560b79d93cdcadd4a52991bf1848c55_1280.jpg",
+          imageSrc: "https://pixabay.com/get/g3e5740b9bb4361e5b407252e5ddf34dc98804e2a5801e3af79b857760eba945f468e2b22d1632352d184e389033de72a3560b79d93cdcadd4a52991bf1848c55_1280.jpg?_wi=2",
           imageAlt: "place setting, dinner, table setting, blue transfer ware, blue dishes, yellow roses, vintage, vintage china, vintage dishes, anniversary, setting, place, plate, table, silverware, dining, white, fork, restaurant, knife, banquet, formal, lunch, cutlery, elegant, meal, dine, utensil, napkin, glass, service, dish, food, silver, eat, flatware, party, reception, wedding, celebration, fine, porcelain, china, spoon, tableware, easter, spring, summer, happy mothers day, kitchen, dishware, traditional, lovely, feminine, beautiful, nature, crystal, candles, eastercollection",
         },
       ]}
@@ -245,19 +245,19 @@ export default function LandingPage() {
         {
           title: "2. 자기표현",
           description: "스스로 생각을 말하는 연습을 합니다.",
-          imageSrc: "https://pixabay.com/get/g608b4096160bc614d9643630b3295e3a605db99298efeef52e0e43e63dfd879c26d24aeaacbcd1a65e08de4f9598ba158389b329df02208f7e47c0dd000c8fd9_1280.jpg",
+          imageSrc: "https://pixabay.com/get/g608b4096160bc614d9643630b3295e3a605db99298efeef52e0e43e63dfd879c26d24aeaacbcd1a65e08de4f9598ba158389b329df02208f7e47c0dd000c8fd9_1280.jpg?_wi=4",
           imageAlt: "studio, microphone, mic, recording, session, orchestra, cable, music",
         },
         {
           title: "3. 계획 훈련",
           description: "큰 목표를 작게 쪼개는 루틴 훈련.",
-          imageSrc: "https://pixabay.com/get/g40b06a9c6c7f3a5386981fc4f31c9853b6dc4cf8289cbb9a4405130ad6e8c962a87c917ffcbc1ffb70eb723c354689c967512828cbad51392b43773c0a744f7e_1280.jpg",
+          imageSrc: "https://pixabay.com/get/g40b06a9c6c7f3a5386981fc4f31c9853b6dc4cf8289cbb9a4405130ad6e8c962a87c917ffcbc1ffb70eb723c354689c967512828cbad51392b43773c0a744f7e_1280.jpg?_wi=4",
           imageAlt: "studio, microphone, mic, recording, session, orchestra, cable, music",
         },
         {
           title: "4. 실행과 성장",
           description: "작은 성공의 경험을 축적합니다.",
-          imageSrc: "https://pixabay.com/get/g3e5740b9bb4361e5b407252e5ddf34dc98804e2a5801e3af79b857760eba945f468e2b22d1632352d184e389033de72a3560b79d93cdcadd4a52991bf1848c55_1280.jpg",
+          imageSrc: "https://pixabay.com/get/g3e5740b9bb4361e5b407252e5ddf34dc98804e2a5801e3af79b857760eba945f468e2b22d1632352d184e389033de72a3560b79d93cdcadd4a52991bf1848c55_1280.jpg?_wi=3",
           imageAlt: "studio, microphone, mic, recording, session, orchestra, cable, music",
         },
       ]}
@@ -287,7 +287,7 @@ export default function LandingPage() {
           handle: "서초구",
           testimonial: "무기력했던 아이가 자신의 언어로 자기 생각을 말하기 시작했습니다.",
           rating: 5,
-          imageSrc: "https://pixabay.com/get/g608b4096160bc614d9643630b3295e3a605db99298efeef52e0e43e63dfd879c26d24aeaacbcd1a65e08de4f9598ba158389b329df02208f7e47c0dd000c8fd9_1280.jpg",
+          imageSrc: "https://pixabay.com/get/g608b4096160bc614d9643630b3295e3a605db99298efeef52e0e43e63dfd879c26d24aeaacbcd1a65e08de4f9598ba158389b329df02208f7e47c0dd000c8fd9_1280.jpg?_wi=5",
           imageAlt: "woman, gym, exercise, workout, training, caucasian woman, elderly woman, man, coach, coaching, trainer, athletic, strength, fit, muscle, fitness, body, gym, gym, gym, gym, gym, elderly woman, coach, coach, coach, coaching, coaching, coaching, trainer, trainer",
         },
         {
@@ -296,7 +296,7 @@ export default function LandingPage() {
           handle: "분당구",
           testimonial: "학원보다 코칭을 먼저 선택한 것이 최고의 결정이었습니다.",
           rating: 5,
-          imageSrc: "https://pixabay.com/get/g40b06a9c6c7f3a5386981fc4f31c9853b6dc4cf8289cbb9a4405130ad6e8c962a87c917ffcbc1ffb70eb723c354689c967512828cbad51392b43773c0a744f7e_1280.jpg",
+          imageSrc: "https://pixabay.com/get/g40b06a9c6c7f3a5386981fc4f31c9853b6dc4cf8289cbb9a4405130ad6e8c962a87c917ffcbc1ffb70eb723c354689c967512828cbad51392b43773c0a744f7e_1280.jpg?_wi=5",
           imageAlt: "woman, gym, exercise, workout, training, caucasian woman, elderly woman, man, coach, coaching, trainer, athletic, strength, fit, muscle, fitness, body, gym, gym, gym, gym, gym, elderly woman, coach, coach, coach, coaching, coaching, coaching, trainer, trainer",
         },
         {
@@ -305,7 +305,7 @@ export default function LandingPage() {
           handle: "송파구",
           testimonial: "실패를 두려워하던 아이가 이제 스스로 작은 계획부터 실행합니다.",
           rating: 5,
-          imageSrc: "https://pixabay.com/get/g3e5740b9bb4361e5b407252e5ddf34dc98804e2a5801e3af79b857760eba945f468e2b22d1632352d184e389033de72a3560b79d93cdcadd4a52991bf1848c55_1280.jpg",
+          imageSrc: "https://pixabay.com/get/g3e5740b9bb4361e5b407252e5ddf34dc98804e2a5801e3af79b857760eba945f468e2b22d1632352d184e389033de72a3560b79d93cdcadd4a52991bf1848c55_1280.jpg?_wi=4",
           imageAlt: "woman, gym, exercise, workout, training, caucasian woman, elderly woman, man, coach, coaching, trainer, athletic, strength, fit, muscle, fitness, body, gym, gym, gym, gym, gym, elderly woman, coach, coach, coach, coaching, coaching, coaching, trainer, trainer",
         },
         {
@@ -314,7 +314,7 @@ export default function LandingPage() {
           handle: "목동",
           testimonial: "아이 내면의 잠재력을 믿게 되었습니다. 코칭의 힘을 느낍니다.",
           rating: 5,
-          imageSrc: "https://pixabay.com/get/g0609ce102634a26671ff23c0ab22f8758930e69948732b2bc9411ea179a3e4721fe615da71f71493062c910114b0794f_1280.jpg",
+          imageSrc: "https://pixabay.com/get/g0609ce102634a26671ff23c0ab22f8758930e69948732b2bc9411ea179a3e4721fe615da71f71493062c910114b0794f_1280.jpg?_wi=2",
           imageAlt: "woman, gym, exercise, workout, training, caucasian woman, elderly woman, man, coach, coaching, trainer, athletic, strength, fit, muscle, fitness, body, gym, gym, gym, gym, gym, elderly woman, coach, coach, coach, coaching, coaching, coaching, trainer, trainer",
         },
       ]}
