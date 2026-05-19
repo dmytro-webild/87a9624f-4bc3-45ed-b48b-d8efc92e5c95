@@ -136,6 +136,7 @@ export default function LandingPage() {
       title="우리 아이 자기주도성 진단"
       description="상태를 확인해보세요."
       background={{ variant: "gradient-bars" }}
+      useInvertedBackground={false}
       buttonText="진단하기"
     />
   </div>
