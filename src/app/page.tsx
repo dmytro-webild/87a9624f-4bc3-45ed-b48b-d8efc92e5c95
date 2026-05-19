@@ -3,13 +3,13 @@
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
 import ContactSplit from '@/components/sections/contact/ContactSplit';
-import FeatureCardEight from '@/components/sections/feature/FeatureCardEight';
+import FeatureCardTwentyFive from '@/components/sections/feature/FeatureCardTwentyFive';
 import FooterLogoReveal from '@/components/sections/footer/FooterLogoReveal';
 import HeroSplitKpi from '@/components/sections/hero/HeroSplitKpi';
 import NavbarLayoutFloatingInline from '@/components/navbar/NavbarLayoutFloatingInline';
 import TestimonialAboutCard from '@/components/sections/about/TestimonialAboutCard';
 import TestimonialCardThirteen from '@/components/sections/testimonial/TestimonialCardThirteen';
-import { Lightbulb } from "lucide-react";
+import { Lightbulb, Brain, Target, Compass } from "lucide-react";
 
 export default function LandingPage() {
   return (
@@ -51,7 +51,7 @@ export default function LandingPage() {
       ]}
       enableKpiAnimation={true}
       buttons={[{ text: "상담 문의하기", href: "#contact" }, { text: "진단 체크리스트", href: "#diagnostic" }]}
-      imageSrc="https://pixabay.com/get/g608b4096160bc614d9643630b3295e3a605db99298efeef52e0e43e63dfd879c26d24aeaacbcd1a65e08de4f9598ba158389b329df02208f7e47c0dd000c8fd9_1280.jpg?_wi=1"
+      imageSrc="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&q=80&w=1200"
       mediaAnimation="slide-up"
       marqueeItems={[
         { type: "text", text: "자기주도 학습 설계" },
@@ -64,16 +64,16 @@ export default function LandingPage() {
   </div>
 
   <div id="problem" data-section="problem">
-      <FeatureCardEight
-      textboxLayout="default"
+      <FeatureCardTwentyFive
+      animationType="blur-reveal"
       useInvertedBackground={true}
-      features={[
-        { title: "동기 부족", description: "시켜야만 공부하는 우리 아이", imageSrc: "https://pixabay.com/get/g3e5740b9bb4361e5b407252e5ddf34dc98804e2a5801e3af79b857760eba945f468e2b22d1632352d184e389033de72a3560b79d93cdcadd4a52991bf1848c55_1280.jpg?_wi=1" },
-        { title: "단절된 대화", description: "공부 얘기만 하면 멈추는 대화", imageSrc: "https://pixabay.com/get/g608b4096160bc614d9643630b3295e3a605db99298efeef52e0e43e63dfd879c26d24aeaacbcd1a65e08de4f9598ba158389b329df02208f7e47c0dd000c8fd9_1280.jpg?_wi=2" },
-        { title: "회피 습관", description: "쉽게 미루고 자꾸 회피하는 아이", imageSrc: "https://pixabay.com/get/g40b06a9c6c7f3a5386981fc4f31c9853b6dc4cf8289cbb9a4405130ad6e8c962a87c917ffcbc1ffb70eb723c354689c967512828cbad51392b43773c0a744f7e_1280.jpg?_wi=1" },
-      ]}
+      textboxLayout="split"
       title="혹시 이런 고민을 하고 계신가요?"
-      description="아이의 문제는 단순한 의지 부족이 아닐 수 있습니다."
+      description="단순한 습관 교정을 넘어, 아이가 스스로의 삶을 설계하는 힘을 길러줍니다."
+      features={[
+        { title: "자기 확신 강화", description: "작은 성공을 통해 스스로를 믿는 힘을 키웁니다.", icon: Brain, mediaItems: [{ imageSrc: "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&q=80&w=800" }, { imageSrc: "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&q=80&w=800" }] },
+        { title: "주도적 학습 설계", description: "학습의 주도권을 아이에게 돌려주는 맞춤 코칭.", icon: Target, mediaItems: [{ imageSrc: "https://images.unsplash.com/photo-1577896851231-707d8978b77e?auto=format&fit=crop&q=80&w=800" }, { imageSrc: "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&q=80&w=800" }] }
+      ]}
     />
   </div>
 
@@ -84,34 +84,36 @@ export default function LandingPage() {
       title="더 큰 잔소리보다, 아이의 방향을 바로 잡는 코칭"
       description="싱클레어 코칭은 아이를 억지로 바꾸려 하지 않습니다."
       subdescription="아이의 방향이 바로 서면, 속도는 스스로 붙습니다."
-      imageSrc="https://pixabay.com/get/g40b06a9c6c7f3a5386981fc4f31c9853b6dc4cf8289cbb9a4405130ad6e8c962a87c917ffcbc1ffb70eb723c354689c967512828cbad51392b43773c0a744f7e_1280.jpg?_wi=2"
+      imageSrc="https://images.unsplash.com/photo-1516627145667-88981657097c?auto=format&fit=crop&q=80&w=1200"
       icon={Lightbulb}
     />
   </div>
 
   <div id="areas" data-section="areas">
-      <FeatureCardEight
-      textboxLayout="split"
+      <FeatureCardTwentyFive
+      animationType="scale-rotate"
       useInvertedBackground={true}
-      features={[
-        { title: "자기표현", description: "자신의 언어로 분명하게 말하는 힘", imageSrc: "https://pixabay.com/get/g6c7f5a02be404207238c4cc2a37832e73939f337afd8f41fcae6de96318b0a47624367ab0572cbd8746a032faa1a0cb53967a6b11a4f212eed4b94d283ca0bec_1280.jpg" },
-        { title: "자존감", description: "작은 성공으로 스스로를 믿는 힘", imageSrc: "https://pixabay.com/get/g608b4096160bc614d9643630b3295e3a605db99298efeef52e0e43e63dfd879c26d24aeaacbcd1a65e08de4f9598ba158389b329df02208f7e47c0dd000c8fd9_1280.jpg?_wi=3" },
-      ]}
-      title="싱클레어 코칭이 기르는 힘"
+      textboxLayout="split"
+      title="싱클레어 코칭이 기르는 핵심 역량"
       description="아이의 내면을 깨우는 4가지 핵심 코칭 영역입니다."
+      features={[
+        { title: "성장 마인드셋", description: "실패를 배움의 과정으로 받아들이는 힘.", icon: Brain, mediaItems: [{ imageSrc: "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&q=80&w=800" }, { imageSrc: "https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?auto=format&fit=crop&q=80&w=800" }] },
+        { title: "자기 조절력", description: "스스로 감정과 학습을 통제하는 힘.", icon: Target, mediaItems: [{ imageSrc: "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&q=80&w=800" }, { imageSrc: "https://images.unsplash.com/photo-1571260899304-425eee6c7e9f?auto=format&fit=crop&q=80&w=800" }] }
+      ]}
     />
   </div>
 
   <div id="program" data-section="program">
-      <FeatureCardEight
-      textboxLayout="split-description"
+      <FeatureCardTwentyFive
+      animationType="depth-3d"
       useInvertedBackground={false}
-      features={[
-        { title: "1. 방향 발견", description: "멈춤의 지점을 정확히 진단합니다.", imageSrc: "https://pixabay.com/get/gc238d16b62e71289e1449ade464504ea07c46755681a5235db4228132581c0559179895c410e43840fbada19527dc8c9ba7d80f338fdb5398017c9209731d3bc_1280.jpg" },
-        { title: "2. 자기표현", description: "스스로 생각을 말하는 연습을 합니다.", imageSrc: "https://pixabay.com/get/g608b4096160bc614d9643630b3295e3a605db99298efeef52e0e43e63dfd879c26d24aeaacbcd1a65e08de4f9598ba158389b329df02208f7e47c0dd000c8fd9_1280.jpg?_wi=4" },
-      ]}
+      textboxLayout="split"
       title="아이의 변화를 만드는 4단계"
-      description="방향 발견부터 실행 성장까지 체계적인 로드맵."
+      description="방향 발견부터 실행 성장까지, 전문 코칭 로드맵을 제안합니다."
+      features={[
+        { title: "01. 방향 발견", description: "현재의 멈춤 지점을 진단하고 가능성을 확인합니다.", icon: Compass, mediaItems: [{ imageSrc: "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&q=80&w=800" }, { imageSrc: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&q=80&w=800" }] },
+        { title: "02. 자기표현", description: "스스로 생각하고 언어로 주도하는 연습.", icon: Brain, mediaItems: [{ imageSrc: "https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&q=80&w=800" }, { imageSrc: "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&q=80&w=800" }] }
+      ]}
     />
   </div>
 
@@ -121,12 +123,12 @@ export default function LandingPage() {
       textboxLayout="default"
       useInvertedBackground={true}
       testimonials={[
-        { id: "1", name: "중학생 학부모", handle: "강남구", testimonial: "아이와의 대화가 달라졌습니다.", rating: 5 },
-        { id: "2", name: "고등학생 학부모", handle: "서초구", testimonial: "무기력했던 아이가 변화했습니다.", rating: 5 },
+        { id: "1", name: "중학생 학부모", handle: "강남구", testimonial: "아이와의 대화가 완전히 달라졌습니다. 스스로 공부를 즐기게 된 점이 가장 놀랍습니다.", rating: 5 },
+        { id: "2", name: "고등학생 학부모", handle: "서초구", testimonial: "학습 코칭을 통해 목표 설정이 명확해졌고, 회복탄력성이 눈에 띄게 좋아졌습니다.", rating: 5 },
       ]}
       showRating={false}
-      title="주도하는 아이로"
-      description="아이의 변화 구조를 만듭니다."
+      title="성장의 결과를 경험하세요"
+      description="실제 코칭을 경험한 학부모님들의 생생한 후기입니다."
     />
   </div>
 
